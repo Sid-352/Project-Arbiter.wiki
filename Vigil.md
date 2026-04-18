@@ -1,4 +1,4 @@
-## Vigil (Observation & Triggers)
+# Vigil (Observation & Triggers)
 
 Vigil acts as eyes of the engine. Vigil monitors the environment for specific signals that trigger a Summons.
 
