@@ -2,13 +2,13 @@
 
 To use Arbiter is to understand its core vocabulary. I use these terms to describe exactly what the engine is doing and why, and many of them are certainly easier to understand than the actual technical terms.
 
-### 1. The Vigil
+### 1. Vigil
 **Eyes.** Pluggable observers that listen for events. Whether it's a file appearing in a folder, a global hotkey, or a specific program starting, the Vigil is what detects the initial spark of a workflow.
 
-### 2. The Atlas
+### 2. Atlas
 **Brain.** A Finite State Machine that manages the overall flow of the engine. It keeps track of whether Arbiter is **Idle**, **Executing**, **Yielded** (paused for human input), or in a **Faulted** state.
 
-### 3. The Signet
+### 3. Signet
 **Guardrails.** Arbiter's security vault. It manages **Trusted Roots** (folders Arbiter is allowed to touch) and **Baton Whitelists** (allowed shell commands). If an action isn't signed by the Signet, it doesn't happen.
 
 ### 4. Summons
